@@ -1,0 +1,7 @@
+docs/00-okladka.md
+docs/01-wstep.md
+docs/02-opis-ogolny.md
+docs/03-interfejsy.md
+docs/04-wymagania-funkcjonalne.md
+docs/05-atrybuty-jakosciowe.md
+docs/06-analiza-i-dodatki.md
