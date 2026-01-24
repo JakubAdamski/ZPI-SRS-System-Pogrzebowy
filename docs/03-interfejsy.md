@@ -24,7 +24,17 @@ Zasady UI/UX (MVP):
 | Potwierdzenie | finalizacja | numer rezerwacji, e-mail potwierdzający |
 | Panel pracownika | obsługa | lista rezerwacji, filtry, zmiana statusu |
 
-> (Opcjonalnie) Link do Figmy / eksporty ekranów w `docs/assets/`.
+#### Eksporty makiet (Figma)
+
+![CL-01 Termin](assets/mockups/CL-01_Termin.png)
+![CL-02 Usługi](assets/mockups/CL-02_Uslugi.png)
+![CL-03 Kosztorys](assets/mockups/CL-03_Kosztorys.png)
+![CL-04 Dane](assets/mockups/CL-04_Dane.png)
+![CL-05 Potwierdzenie](assets/mockups/CL-05_Potwierdzenie.png)
+
+![ST-01 Login](assets/mockups/ST-01_Login.png)
+![ST-02 Lista rezerwacji](assets/mockups/ST-02_Lista.png)
+![ST-03 Szczegóły rezerwacji](assets/mockups/ST-03_Szczegoly.png)
 
 ## 3.2. Interfejsy programowe (API)
 

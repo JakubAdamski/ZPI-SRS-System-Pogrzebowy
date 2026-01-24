@@ -56,9 +56,6 @@ Celem analizy porównawczej było zestawienie naszego rozwiązania z praktykami 
 
 ## Dodatek A: Diagram przypadków użycia (Use Case Diagram)
 
-> **Miejsce na diagram** – wrzuć plik np. do `docs/assets/diagrams/use-case-diagram.png`
-> i podmień link poniżej.
-
 ![Diagram przypadków użycia](assets/diagrams/use-case-diagram.png)
 
 ## Dodatek B: Persony użytkowników
